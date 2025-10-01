@@ -32,7 +32,11 @@ Lumi PDF Creator is a privacy-focused mobile application that allows users to cr
 
 ## 📞 Contact
 
-- **Email**: support@lumipdf.com
+- **Company**: Atech Engineering Solutions SRL
+- **Email**: sales@atech-tools.com
+- **Phone**: +40729689610
+- **Website**: https://www.atech-tools.com
+- **Address**: com. Tomesti, jud. Iasi, 707515, Romania
 - **In-App**: Use "Contact Support" in the Settings menu
 
 ## 📜 License
@@ -41,4 +45,4 @@ The content of this repository is proprietary. The legal documents contained her
 
 ---
 
-© 2025 Alexandru Vucolov. All rights reserved.
+© 2025 Atech Engineering Solutions SRL. All rights reserved.
